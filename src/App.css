@@ -1,38 +1,143 @@
-.App {
-  text-align: center;
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #c3aede;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.page {
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding: 30px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  background: #fff;
+  border-radius: 24px;
+  padding: 20px 16px 28px;
+  align-self: flex-start;
+}
+
+.container h1 {
+  text-align: center;
+  font-size: 24px;
+  margin: 0 0 20px;
+}
+
+.section { margin-bottom: 24px; }
+
+/* Summary */
+.balance-label { margin: 0; font-size: 14px; }
+.balance { margin: 0 0 14px; font-size: 34px; font-weight: 400; }
+
+.inc-exp {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  border-radius: 14px;
+  padding: 14px;
+}
+.inc-exp h4 { margin: 0 0 6px; font-size: 14px; }
+.money { margin: 0; font-size: 24px; }
+.money.plus { color: #5fd068; }
+.money.minus { color: #e46060; }
+.divider { width: 1px; height: 45px; background: #ddd; }
+
+/* Headings */
+.heading {
+  margin: 0 0 12px;
+  padding-bottom: 6px;
+  font-size: 18px;
+  border-bottom: 2px solid #e3d9f0;
+}
+
+/* History */
+.list { list-style: none; margin: 0; padding: 0; }
+.list li {
+  display: flex;
+  justify-content: space-between;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 14px;
+}
+.plus-border { border-right: 6px solid #5fd068; }
+.minus-border { border-right: 6px solid #e46060; }
+
+/* Form */
+.form {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+.form label { margin-bottom: 6px; font-size: 16px; }
+.form input[type="text"],
+.form input[type="number"] {
+  padding: 8px;
+  margin-bottom: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+.form .radio {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.form button {
+  padding: 8px;
+  background: #8e63c6;
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.form button:hover { background: #7a50b0; }
+.transaction-details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.transaction-details small {
+  color: #777;
+}
+
+.transaction-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.delete-btn {
+  background: #e46060;
   color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
 }
 
-.App-link {
-  color: #61dafb;
+.empty-state {
+  text-align: center;
+  padding: 25px;
+  background: #f5f0fa;
+  border-radius: 12px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.empty-state p {
+  color: #777;
 }
